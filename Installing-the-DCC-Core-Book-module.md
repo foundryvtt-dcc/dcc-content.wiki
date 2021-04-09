@@ -1,0 +1,19 @@
+Activating and Installing your Core Book Module
+
+To activate your module, go to your dashboard on the Goodman Games online store. Hit the Downloads button and you will see a PDF link:
+
+![](https://imgur.com/fILPSpZ.jpg)
+
+Download this PDF, which has your key in it.
+
+Head to Foundry VTT's website where you can enter it in. In the top right, log in, then click your username. In the bottom left, you will see a Premium Content button. Click this, and you will see a page to enter your key:
+
+![](https://imgur.com/Z9kl2AA.jpg)
+
+Enter your key and click Activate Content. The Core Book module is now linked to your account.
+
+Now go to your Foundry server in your browser and click Install Module from Setup.
+
+Click Premium Content on the left, and you can install your new module:
+
+![](https://imgur.com/5oDzJN4.jpg)
