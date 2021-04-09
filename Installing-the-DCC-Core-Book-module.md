@@ -6,7 +6,7 @@ To activate your module, go to your dashboard on the Goodman Games online store.
 
 Download this PDF, which has your key in it.
 
-Head to Foundry VTT's website where you can enter it in. In the top right, log in, then click your username. In the bottom left, you will see a Premium Content button. Click this, and you will see a page to enter your key:
+Head to  where you can enter it in. In the top right, log in, then click your username. In the bottom left, you will see a Premium Content button. Click this, and you will see a page to enter your key:
 
 ![](https://imgur.com/Z9kl2AA.jpg)
 
