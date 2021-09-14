@@ -1,0 +1,1 @@
+This page has moved here: [https://github.com/foundryvtt-dcc/dcc-content/wiki/Installing-the-Paid-Foundry-Modules](https://github.com/foundryvtt-dcc/dcc-content/wiki/Installing-the-Paid-Foundry-Modules)
