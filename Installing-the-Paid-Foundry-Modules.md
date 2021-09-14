@@ -1,6 +1,6 @@
-Activating and Installing your Core Book Module
+Activating and Installing your Paid Foundry Module Module
 
-To activate your module, go to your dashboard on the Goodman Games online store. Hit the Downloads button and you will see a PDF link:
+To activate your module, go to your dashboard on the Goodman Games online store. Hit the Downloads button and you will see a PDF link (this example is for the Core Book, you will see a similar link for other modules):
 
 ![](https://imgur.com/fILPSpZ.jpg)
 
@@ -10,10 +10,10 @@ Head to [Foundry VTT's website](https://www.foundryvtt.com)  where you can enter
 
 ![](https://imgur.com/Z9kl2AA.jpg)
 
-Enter your key and click Activate Content. The Core Book module is now linked to your account.
+Enter your key and click Activate Content. The Paid Foundry module is now linked to your account.
 
 Now go to your Foundry server in your browser and click Install Module from Setup.
 
-Click Premium Content on the left, and you can install your new module:
+Click Premium Content on the left, and you can install your new module (choose the correct one from the list):
 
 ![](https://imgur.com/5oDzJN4.jpg)
