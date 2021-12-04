@@ -12,7 +12,7 @@ Head to [Foundry VTT's website](https://www.foundryvtt.com)  where you can enter
 
 Enter your key and click Activate Content. The Paid Foundry module is now linked to your account.
 
-Now go to your Foundry server in your browser and click Install Module from Setup.
+Now go to your Foundry server in your browser and click Install Module from the Add-on Modules tab in Setup.
 
 Click Premium Content on the left, and you can install your new module (choose the correct one from the list):
 
