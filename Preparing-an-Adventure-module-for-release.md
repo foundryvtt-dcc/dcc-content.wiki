@@ -7,3 +7,7 @@ This is a checklist of items that must be present in an adventure in order to re
 > * Separate journal entries for each area
 > * All magic items and art journal entries linked, art inserted into the flow of the adventure as in the PDF
 > * All area text placed on the map, with read aloud in italics, and anything else marked SECRET
+* Map views centered
+* All tokens/journal entries linked correctly
+* Add Credits/OGL
+* Make sure the import dialog works
