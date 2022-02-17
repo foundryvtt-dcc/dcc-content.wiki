@@ -12,3 +12,4 @@ This is a checklist of items that must be present in an adventure in order to re
 * Add Credits/OGL
 * Make sure the import dialog works
 * Title scene with "START HERE" button
+* Run the 'Setup All Players/NPCs' macros from the DCC System Macros Compendium
