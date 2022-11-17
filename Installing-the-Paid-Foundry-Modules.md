@@ -17,3 +17,5 @@ Now go to your Foundry server in your browser and click Install Module from the 
 Click Premium Content on the left, and you can install your new module (choose the correct one from the list):
 
 ![](https://imgur.com/5oDzJN4.jpg)
+
+Here is the [User guide for the DCC System](https://github.com/foundryvtt-dcc/dcc/wiki/DCC-System-User-Guide)
