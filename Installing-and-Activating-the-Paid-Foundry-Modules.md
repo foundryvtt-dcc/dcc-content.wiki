@@ -1,5 +1,3 @@
-Activating and Installing your Paid Foundry Module Module
-
 To activate your module, go to your dashboard on the Goodman Games online store. Hit the Downloads button and you will see a PDF link (this example is for the Core Book, you will see a similar link for other modules):
 
 ![](https://imgur.com/fILPSpZ.jpg)
