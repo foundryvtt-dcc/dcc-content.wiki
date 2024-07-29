@@ -16,4 +16,4 @@ Click Premium Content on the left, and you can install your new module (choose t
 
 ![](https://imgur.com/5oDzJN4.jpg)
 
-Here is the [User guide for the DCC System](https://github.com/foundryvtt-dcc/dcc/wiki/DCC-System-User-Guide)
+Make sure you look over the [User guide for the DCC System](https://github.com/foundryvtt-dcc/dcc/wiki/DCC-System-User-Guide)
