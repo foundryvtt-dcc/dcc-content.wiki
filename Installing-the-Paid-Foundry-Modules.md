@@ -21,5 +21,12 @@ If you purchased through foundryvtt.store and not goodman-games.com, you can ski
 
 3. Go into your world, click the "Settings" tab, and then choose "Manage Modules". Check the boxes for any paid modules you want to use.
 
+> <img width="316" alt="image" src="https://github.com/user-attachments/assets/78794ce4-9906-4fbb-81a6-25dd506fc96c" />
+
+> <img width="299" alt="image" src="https://github.com/user-attachments/assets/abc6b9d5-cb95-4a38-8dc5-90d30844b8b5" />
+
+> <img width="389" alt="image" src="https://github.com/user-attachments/assets/f74cccdb-9896-4d83-a860-bb4ce6714e11" />
+
+
 4. Make sure you look over the [User guide for the DCC System](https://github.com/foundryvtt-dcc/dcc/wiki/FoundryVTT-DCC-System-User-Guide)
 
