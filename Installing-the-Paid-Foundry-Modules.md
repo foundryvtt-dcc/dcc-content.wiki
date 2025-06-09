@@ -19,7 +19,7 @@ If you purchased through foundryvtt.store and not goodman-games.com, you can ski
 
 > ![](https://imgur.com/5oDzJN4.jpg)
 
-3. Go into your world, click the "Settings" tab, and then choose "Manage Modules". Check the boxes for any paid modules you want to use.
+3. Go into your world, click the "Settings" tab, and then choose "Manage Modules". Check the boxes for the paid module you wish to use (e.g. the Dungeon Crawl Classics Core Book).
 
 > <img width="316" alt="image" src="https://github.com/user-attachments/assets/78794ce4-9906-4fbb-81a6-25dd506fc96c" />
 
