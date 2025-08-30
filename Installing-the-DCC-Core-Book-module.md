@@ -1,1 +1,1 @@
-This page has moved here: [https://github.com/foundryvtt-dcc/dcc-content/wiki/Installing-the-Paid-Foundry-Modules](https://github.com/foundryvtt-dcc/dcc-content/wiki/Installing-the-Paid-Foundry-Modules)
+This page has moved here: [https://foundryvtt-dungeon-crawl-classics-user-guide.readthedocs.io/en/latest/](https://foundryvtt-dungeon-crawl-classics-user-guide.readthedocs.io/en/latest/)
